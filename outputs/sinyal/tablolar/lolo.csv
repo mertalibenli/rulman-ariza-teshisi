@@ -1,0 +1,17 @@
+test_yuku_HP,model,makro_F1,makro_F1_0dB
+0,Random Forest (öznitelik),1.0,0.6493
+0,SVM-RBF (öznitelik),1.0,0.1201
+0,1D-CNN (ham dalga),0.9993,0.3435
+0,1D-CNN + gürültü artırma,0.9866,0.9874
+1,Random Forest (öznitelik),1.0,0.7945
+1,SVM-RBF (öznitelik),1.0,0.1153
+1,1D-CNN (ham dalga),1.0,0.5966
+1,1D-CNN + gürültü artırma,1.0,0.9922
+2,Random Forest (öznitelik),1.0,0.8085
+2,SVM-RBF (öznitelik),1.0,0.1156
+2,1D-CNN (ham dalga),1.0,0.5758
+2,1D-CNN + gürültü artırma,0.9993,0.9766
+3,Random Forest (öznitelik),1.0,0.8668
+3,SVM-RBF (öznitelik),1.0,0.1155
+3,1D-CNN (ham dalga),0.9612,0.732
+3,1D-CNN + gürültü artırma,0.9195,0.9175

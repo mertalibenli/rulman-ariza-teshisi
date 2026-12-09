@@ -1,0 +1,61 @@
+sinif,SNR_giris_dB,yontem,SNR_cikis_dB,spektral_yakinsama,DTW
+Normal,5,Gürültülü (işlemsiz),4.989,0.419,0.186
+Normal,5,Butterworth 2-5 kHz (bant içi),4.749,0.412,0.2
+Normal,5,Dalgacık VisuShrink,0.09,0.981,0.376
+Normal,5,Dalgacık BayesShrink,1.572,0.801,0.283
+Normal,5,Wiener (n=15),2.099,0.696,0.276
+Normal,0,Gürültülü (işlemsiz),0.015,0.767,0.267
+Normal,0,Butterworth 2-5 kHz (bant içi),-0.193,0.758,0.257
+Normal,0,Dalgacık VisuShrink,-0.016,0.99,0.401
+Normal,0,Dalgacık BayesShrink,1.094,0.836,0.296
+Normal,0,Wiener (n=15),1.532,0.706,0.286
+Normal,-5,Gürültülü (işlemsiz),-4.952,1.437,0.282
+Normal,-5,Butterworth 2-5 kHz (bant içi),-5.13,1.434,0.273
+Normal,-5,Dalgacık VisuShrink,-0.315,1.018,0.418
+Normal,-5,Dalgacık BayesShrink,0.445,0.894,0.332
+Normal,-5,Wiener (n=15),0.172,0.753,0.287
+IR,5,Gürültülü (işlemsiz),4.963,0.441,0.187
+IR,5,Butterworth 2-5 kHz (bant içi),7.262,0.317,0.154
+IR,5,Dalgacık VisuShrink,-0.005,0.997,0.396
+IR,5,Dalgacık BayesShrink,2.834,0.652,0.226
+IR,5,Wiener (n=15),2.923,0.618,0.252
+IR,0,Gürültülü (işlemsiz),-0.023,0.817,0.25
+IR,0,Butterworth 2-5 kHz (bant içi),2.26,0.593,0.221
+IR,0,Dalgacık VisuShrink,-0.13,1.013,0.403
+IR,0,Dalgacık BayesShrink,0.586,0.89,0.327
+IR,0,Wiener (n=15),1.904,0.687,0.28
+IR,-5,Gürültülü (işlemsiz),-5.06,1.526,0.291
+IR,-5,Butterworth 2-5 kHz (bant içi),-2.713,1.095,0.263
+IR,-5,Dalgacık VisuShrink,-0.409,1.048,0.407
+IR,-5,Dalgacık BayesShrink,-0.056,1.009,0.495
+IR,-5,Wiener (n=15),0.1,0.83,0.304
+B,5,Gürültülü (işlemsiz),4.946,0.456,0.192
+B,5,Butterworth 2-5 kHz (bant içi),7.762,0.316,0.154
+B,5,Dalgacık VisuShrink,-0.02,1.0,0.44
+B,5,Dalgacık BayesShrink,0.0,1.0,0.51
+B,5,Wiener (n=15),1.928,0.716,0.302
+B,0,Gürültülü (işlemsiz),0.031,0.844,0.26
+B,0,Butterworth 2-5 kHz (bant içi),2.804,0.587,0.218
+B,0,Dalgacık VisuShrink,-0.106,1.008,0.444
+B,0,Dalgacık BayesShrink,-0.015,1.002,0.505
+B,0,Wiener (n=15),1.197,0.765,0.338
+B,-5,Gürültülü (işlemsiz),-4.922,1.556,0.293
+B,-5,Butterworth 2-5 kHz (bant içi),-2.151,1.084,0.264
+B,-5,Dalgacık VisuShrink,-0.375,1.037,0.44
+B,-5,Dalgacık BayesShrink,-0.037,1.006,0.511
+B,-5,Wiener (n=15),-0.157,0.865,0.36
+OR,5,Gürültülü (işlemsiz),4.964,0.459,0.168
+OR,5,Butterworth 2-5 kHz (bant içi),8.162,0.299,0.122
+OR,5,Dalgacık VisuShrink,0.247,0.957,0.391
+OR,5,Dalgacık BayesShrink,5.969,0.442,0.15
+OR,5,Wiener (n=15),5.343,0.459,0.171
+OR,0,Gürültülü (işlemsiz),-0.026,0.855,0.236
+OR,0,Butterworth 2-5 kHz (bant içi),3.136,0.554,0.189
+OR,0,Dalgacık VisuShrink,-0.051,1.001,0.384
+OR,0,Dalgacık BayesShrink,2.374,0.7,0.222
+OR,0,Wiener (n=15),3.564,0.565,0.203
+OR,-5,Gürültülü (işlemsiz),-4.972,1.571,0.305
+OR,-5,Butterworth 2-5 kHz (bant içi),-1.756,1.008,0.27
+OR,-5,Dalgacık VisuShrink,-0.35,1.039,0.372
+OR,-5,Dalgacık BayesShrink,0.039,0.991,0.412
+OR,-5,Wiener (n=15),0.836,0.791,0.271

@@ -1,0 +1,7 @@
+,makro_F1,makro_F1,makro_F1,makro_F1_0dB,makro_F1_0dB,makro_F1_0dB
+,mean,std,min,mean,std,min
+model,,,,,,
+Random Forest (öznitelik),1.0,0.0,1.0,0.7798,0.0925,0.6493
+SVM-RBF (öznitelik),1.0,0.0,1.0,0.1166,0.0023,0.1153
+1D-CNN (ham dalga),0.9901,0.0193,0.9612,0.562,0.1613,0.3435
+1D-CNN + gürültü artırma,0.9764,0.0384,0.9195,0.9684,0.0346,0.9175
